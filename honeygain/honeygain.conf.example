@@ -1,0 +1,5 @@
+# Copy to honeygain.conf, chmod 600, fill in credentials, and set HG_TOU_ACCEPT=1
+HG_EMAIL=""
+HG_PASS=""
+HG_DEVICE="TUF-AX3000-V2"
+HG_TOU_ACCEPT=0
